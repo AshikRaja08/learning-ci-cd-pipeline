@@ -1,18 +1,24 @@
+
 name: Hello
 
 on:
   push:
-    branches: -main
-    
+    branches:
+      - main
+
 jobs:
   greet:
-    runs-on: ubuntu-latesst
+    runs-on: ubuntu-latest
+
     steps:
       - name: say hello to user
-        runs: echo "Hello $username"
+        run: echo "Hello ${{ github.actor }}"
+
   details:
-    runs-on: ubuntu-letest
+    runs-on: ubuntu-latest
+
     steps:
-      - name: what is the version of python & docker
-        run: python --version && docker --version
-        
+      - name: check python and docker version
+        run: |
+          python --version
+          docker --version
