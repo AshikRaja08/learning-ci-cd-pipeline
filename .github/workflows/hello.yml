@@ -2,17 +2,17 @@ name: Hello
 
 on:
   push:
-    branches (main):
+    branches: -main
     
 jobs:
   greet:
-    runs-on: ubuntu-letest
+    runs-on: ubuntu-latesst
     steps:
       - name: say hello to user
         runs: echo "Hello $username"
   details:
-    runs: ubuntu-letest
+    runs-on: ubuntu-letest
     steps:
       - name: what is the version of python & docker
-        runs: python --version && docker --version
+        run: python --version && docker --version
         
