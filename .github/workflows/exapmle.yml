@@ -1,0 +1,10 @@
+app:
+  application_name: myApp
+  env: dev
+  version: 1.0
+  status: true
+
+  technologies:
+    - python
+    - Docker
+    - Github Actions
